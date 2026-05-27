@@ -1,22 +1,74 @@
-# Python
+# ===== Python =====
 .venv/
+venv/
+env/
 __pycache__/
 *.py[cod]
 *.pyd
+*.egg-info/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Local model/cache artifacts
+# ===== Local model/cache artifacts =====
 models/
 .cache/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.gguf
+*.ckpt
 
-# Downloaded/generated audio datasets
+# ===== Downloaded/generated audio datasets =====
 audio/
 dolly_audio_100_samples/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.opus
 
-# Generated benchmark outputs
+# ===== Generated benchmark outputs =====
 benchmark/outputs/
 benchmark/phase1_manifest.csv
 benchmark/phase1_manifest_phowhisper_tiny.csv
+benchmark/**/audio/
+benchmark/**/results/
 
-# Local extracted/transient files
+# ===== Hugging Face / model hubs =====
+.huggingface/
+hf_cache/
+
+# ===== Local extracted/transient files =====
 docs/*_extracted.txt
+
+# ===== Python packaging / build =====
+dist/
+build/
+*.egg
+.ipynb_checkpoints/
+
+# ===== Logs / temp =====
+*.log
+*.tmp
+tmp/
+
+# ===== IDE / editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Secrets =====
+.env
+.env.local
+*.key
+*.pem
