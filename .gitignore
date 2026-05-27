@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+
+# Local model/cache artifacts
+models/
+.cache/
+
+# Downloaded/generated audio datasets
+audio/
+dolly_audio_100_samples/
+
+# Generated benchmark outputs
+benchmark/outputs/
+benchmark/phase1_manifest.csv
+benchmark/phase1_manifest_phowhisper_tiny.csv
+
+# Local extracted/transient files
+docs/*_extracted.txt

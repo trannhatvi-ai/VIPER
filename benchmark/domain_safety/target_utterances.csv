@@ -1,0 +1,31 @@
+id,category,reference_text,status
+safety_0001,emergency,Dừng máy ngay lập tức.,needs_real_recording
+safety_0002,emergency,Có người bị kẹt trong khu vực băng chuyền.,needs_real_recording
+safety_0003,emergency,Ngắt nguồn điện khẩn cấp.,needs_real_recording
+safety_0004,emergency,Gọi đội an toàn đến khu vực số ba.,needs_real_recording
+safety_0005,fire,Có khói ở phòng điện.,needs_real_recording
+safety_0006,fire,Lấy bình chữa cháy gần cửa ra vào.,needs_real_recording
+safety_0007,fire,Sơ tán khỏi nhà xưởng ngay.,needs_real_recording
+safety_0008,fire,Không dùng thang máy khi có cháy.,needs_real_recording
+safety_0009,ppe,Đội mũ bảo hộ trước khi vào công trường.,needs_real_recording
+safety_0010,ppe,Đeo kính bảo hộ khi cắt kim loại.,needs_real_recording
+safety_0011,ppe,Kiểm tra dây an toàn trước khi làm việc trên cao.,needs_real_recording
+safety_0012,ppe,Mang găng tay cách điện khi sửa tủ điện.,needs_real_recording
+safety_0013,machine,Không đứng gần máy ép khi máy đang chạy.,needs_real_recording
+safety_0014,machine,Khóa van khí nén trước khi bảo trì.,needs_real_recording
+safety_0015,machine,Băng chuyền đang chạy ngược chiều.,needs_real_recording
+safety_0016,machine,Máy cắt phát ra tiếng động bất thường.,needs_real_recording
+safety_0017,hazard,Sàn đang trơn, đi chậm lại.,needs_real_recording
+safety_0018,hazard,Có vật cản trên lối thoát hiểm.,needs_real_recording
+safety_0019,hazard,Khu vực này có điện áp cao.,needs_real_recording
+safety_0020,hazard,Không chạm vào dây điện bị hở.,needs_real_recording
+safety_0021,coordination,Anh kiểm tra lại cảm biến cửa an toàn.,needs_real_recording
+safety_0022,coordination,Chị báo cho trưởng ca ngay bây giờ.,needs_real_recording
+safety_0023,coordination,Đưa người bị thương ra khu vực an toàn.,needs_real_recording
+safety_0024,coordination,Chặn lối vào cho đến khi có thông báo mới.,needs_real_recording
+safety_0025,inspection,Kiểm tra áp suất bình khí trước khi vận hành.,needs_real_recording
+safety_0026,inspection,Ghi lại mã lỗi trên bảng điều khiển.,needs_real_recording
+safety_0027,inspection,Đèn cảnh báo nhiệt độ đang bật.,needs_real_recording
+safety_0028,inspection,Cảm biến khói cần được kiểm tra lại.,needs_real_recording
+safety_0029,noise,Nói lại chậm hơn vì khu vực này rất ồn.,needs_real_recording
+safety_0030,noise,Tôi không nghe rõ hướng dẫn qua bộ đàm.,needs_real_recording

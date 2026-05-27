@@ -1,0 +1,8 @@
+faster-whisper
+sounddevice
+scipy
+transformers
+torch
+silero-vad
+datasets
+soundfile
